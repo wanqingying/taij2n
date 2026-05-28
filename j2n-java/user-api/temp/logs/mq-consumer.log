@@ -1,0 +1,4 @@
+2026-05-28 23:03:15.761 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] INFO  - [MQ-RECV] 收到邮件任务: to=test@example.com subject=测试邮件 content=Hello from MQ!
+2026-05-28 23:03:15.761 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] INFO  - [MQ-DONE] 邮件处理完成: to=test@example.com
+2026-05-28 23:09:03.045 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] INFO  - [MQ-RECV] 收到邮件任务: to=test@example.com subject=优化测试 content=JacksonJsonMessageConverter
+2026-05-28 23:09:03.046 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] INFO  - [MQ-DONE] 邮件处理完成: to=test@example.com

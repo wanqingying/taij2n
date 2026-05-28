@@ -470,3 +470,10 @@ Caused by: java.lang.ClassNotFoundException: ObjectMapper
 2026-05-28 23:09:02.774 [http-nio-8081-exec-1] INFO  c.e.u.i.ApiLoggingInterceptor - [API] GET /health | query=null | body= | status=200 | resp={"status":"UP","timestamp":"2026-05-28T23:09:02.675085897","service":"user-api"} | cost=123ms
 2026-05-28 23:09:03.027 [http-nio-8081-exec-2] INFO  c.example.userapi.mq.EmailProducer - [MQ-SEND] 邮件消息已发送 to=test@example.com subject=优化测试
 2026-05-28 23:09:03.032 [http-nio-8081-exec-2] INFO  c.e.u.i.ApiLoggingInterceptor - [API] POST /emails/send | query=null | body={"to":"test@example.com","subject":"优化测试","content":"JacksonJsonMessageConverter"} | status=202 | resp={"status":"queued","to":"test@example.com","subject":"优化测试"} | cost=248ms
+2026-05-28 23:22:45.937 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2026-05-28 23:22:46.181 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2026-05-28 23:22:46.201 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-28 23:22:46.207 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-05-28 23:22:46.242 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-28 23:22:46.246 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-05-28 23:22:46.248 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

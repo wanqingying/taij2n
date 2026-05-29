@@ -7,7 +7,12 @@
 		"rootDir": "src",
 		"strict": false,
 		"esModuleInterop": true,
-		"skipLibCheck": true
+		"skipLibCheck": true,
+		"paths": {
+			// "@colbymchenry/codegraph": [
+			// 	"./node_modules/@colbymchenry/codegraph-linux-arm64/lib/dist/index.d.ts"
+			// ]
+		}
 	},
 	"include": [
 		"src/**/*"

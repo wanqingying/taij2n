@@ -1,0 +1,48 @@
+{
+	"projectName": "user-api",
+	"java": {
+		"projectPath": "/workspace/taij2n/j2n-java/user-api",
+		"basePackage": "com.example.userapi",
+		"buildTool": "maven",
+		"baseUrl": "http://localhost:8080"
+	},
+	"node": {
+		"projectPath": "/workspace/taij2n/output/user-api",
+		"serverPort": 3000,
+		"packageManager": "npm"
+	},
+	"models": {
+		"taskSplit": {
+			"provider": "openai",
+			"modelId": "gpt-4.1"
+		},
+		"codeGen": {
+			"provider": "openai",
+			"modelId": "gpt-4.1"
+		},
+		"archAnalysis": {
+			"providerID": "ada",
+			"modelID": "ada-claude-sonnet-4-6"
+		},
+		"fix": {
+			"providerID": "ada",
+			"modelID": "ada-claude-sonnet-4-6"
+		},
+		"diff": {
+			"providerID": "ada",
+			"modelID": "ada-claude-haiku-4-5"
+		}
+	},
+	"diff": {
+		"ignoreFields": [
+			"timestamp",
+			"traceId",
+			"requestId",
+			"createdAt",
+			"updatedAt"
+		],
+		"maxFixIterations": 5
+	},
+	"replacementMap": {},
+	"architectureAnalyzed": false
+}
